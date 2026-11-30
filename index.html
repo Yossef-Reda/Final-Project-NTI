@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyStore - Football Gear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="home">
+
+
+    <!-- دا شريط ال nav-bar اللي فوق -->
+    <div class="nav">
+        <a href="#home" class="logo">My<span>Store</span></a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </div>
+
+
+           <!-- من هنا بدايه المنتجات اللي عندي في الاستور -->
+
+    <section id="categories" class="products">
+        <h2>Football Gear</h2>
+        <div class="products-grid">
+            <!-- 1 -->
+            <div class="product-card">
+                <img src="images/1.webp" alt="Al Ahly Home Jersey">
+                <h3>Al Ahly Home Jersey</h3>
+                <p class="price">650 EGP</p>
+                <button class="btn1">Details</button>
+                <button class="add-cart" data-name="Al Ahly Home Jersey" data-price="650">Add to Cart</button>
+            </div>
+
+            <!-- 2 -->
+            <div class="product-card">
+                <img src="images/2.webp" alt="Away White Jersey">
+                <h3>Away White Jersey</h3>
+                <p class="price">650 EGP</p>
+                <button class="btn2">Details</button>
+                <button class="add-cart" data-name="Away White Jersey" data-price="650">Add to Cart</button>
+            </div>
+
+            <!-- 3 -->
+            <div class="product-card">
+                <img src="images/3.jpg" alt="Nike Mercurial Boots">
+                <h3>Nike Mercurial Boots</h3>
+                <p class="price">1800 EGP</p>
+                <button class="btn3">Details</button>
+                <button class="add-cart" data-name="Nike Mercurial Boots" data-price="1800">Add to Cart</button>
+            </div>
+
+            <!-- 4 -->
+            <div class="product-card">
+                <img src="images/4.avif" alt="Black Turf Boots">
+                <h3>Black Turf Boots</h3>
+                <p class="price">1500 EGP</p>
+                <button class="btn4">Details</button>
+                <button class="add-cart" data-name="Black Turf Boots" data-price="1500">Add to Cart</button>
+            </div>
+
+            <!-- 5 -->
+            <div class="product-card">
+                <img src="images/5.avif" alt="Adidas F50 Turf Boots">
+                <h3>Adidas F50 Turf Boots</h3>
+                <p class="price">1900 EGP</p>
+                <button class="btn5">Details</button>
+                <button class="add-cart" data-name="Adidas F50 Turf Boots" data-price="1900">Add to Cart</button>
+            </div>
+
+            <!-- 6 -->
+            <div class="product-card">
+                <img src="images/6.avif" alt="AC Milan Home Jersey">
+                <h3>AC Milan Home Jersey</h3>
+                <p class="price">700 EGP</p>
+                <button class="btn6">Details</button>
+                <button class="add-cart" data-name="AC Milan Home Jersey" data-price="700">Add to Cart</button>
+            </div>
+
+            <!-- 7 -->
+            <div class="product-card">
+                <img src="images/7.jpg" alt="White & Gold Football Boots">
+                <h3>White & Gold Football Boots</h3>
+                <p class="price">1750 EGP</p>
+                <button class="btn7">Details</button>
+                <button class="add-cart" data-name="White & Gold Football Boots" data-price="1750">Add to Cart</button>
+            </div>
+
+            <!-- 8 -->
+            <div class="product-card">
+                <img src="images/8.avif" alt="Liverpool Home Jersey">
+                <h3>Liverpool Home Jersey</h3>
+                <p class="price">700 EGP</p>
+                <button class="btn8">Details</button>
+                <button class="add-cart" data-name="Liverpool Home Jersey" data-price="700">Add to Cart</button>
+            </div>
+
+            <!-- 9 -->
+            <div class="product-card">
+                <img src="images/9.webp" alt="Barcelona Home Jersey">
+                <h3>Barcelona Home Jersey</h3>
+                <p class="price">700 EGP</p>
+                <button class="btn9">Details</button>
+                <button class="add-cart" data-name="Barcelona Home Jersey" data-price="700">Add to Cart</button>
+            </div>
+
+            <!-- 10 -->
+            <div class="product-card">
+                <img src="images/10.jpg" alt="FIFA Official Match Ball">
+                <h3>FIFA Official Match Ball</h3>
+                <p class="price">950 EGP</p>
+                <button class="btn10">Details</button>
+                <button class="add-cart" data-name="FIFA Official Match Ball" data-price="950">Add to Cart</button>
+            </div>
+
+            <!-- 11 -->
+            <div class="product-card">
+                <img src="images/11.webp" alt="Barcelona Retro Jersey">
+                <h3>Barcelona Retro Jersey</h3>
+                <p class="price">800 EGP</p>
+                <button class="btn11">Details</button>
+                <button class="add-cart" data-name="Barcelona Retro Jersey" data-price="800">Add to Cart</button>
+            </div>
+
+            <!-- 12 -->
+            <div class="product-card">
+                <img src="images/12.webp" alt="Manchester City Home Jersey">
+                <h3>Manchester City Home Jersey</h3>
+                <p class="price">700 EGP</p>
+                <button class="btn12">Details</button>
+                <button class="add-cart" data-name="Manchester City Home Jersey" data-price="700">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+    <!-- نهايه المنتجات اللي عندي في الصفحه -->
+
+
+
+    
+ي
+    <!--  هنا المشترياات بتاعتي -->
+    <section class="cart-section">
+        <h2>My Cart (<span id="cart-count">0</span>)</h2>
+        <ul id="cart-items"></ul>
+        <p>Total: <strong id="cart-total">0</strong> EGP</p>
+    </section>
+
+     <section id="about" class="about-section">
+        <h2>About MyStore</h2>
+       <p>
+    Welcome to MyStore, your go-to spot for football jerseys, turf boots, and match essentials designed for comfort and performance on and off the pitch. Whether you are looking for classic club kits, modern lightweight boots for artificial turf, or official match balls, our collection brings together quality, style, and affordable prices in one place. Browse our latest football gear, check product details easily, and add your favorites to your cart in just a few clicks.
+</p>
+    </section> 
+
+
+    <!-- دا التواصل  -->
+
+    <section id="contact" class="contact-section">
+        <h2>Contact Us</h2>
+
+        <div class="contact-links">
+            <a href="mailto:yossefredahegazy@email.com?subject=Hello%20yossef%20in%20NTI">Send Email</a>
+
+            <a href="https://wa.me/201066675521?text=Hello%20yossef%20in%20NTI" target="_blank">
+                <img src="images/whats app.png" alt="WhatsApp" width="40" height="40">
+                WhatsApp
+            </a>
+
+            <a href="https://t.me/RedaHegazy" target="_blank">
+                <img src="images/telegram.jpg" alt="Telegram" width="40" height="40">
+                Telegram
+            </a>
+
+            <a href="tel:+201066675521">
+                <img src="images/phon.jpg" alt="Call" width="40" height="40">
+                Call Me
+            </a>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
